@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Web Testing & Development</title>
+    <meta name="description" content="A static page dedicated to web testing and development using Pico CSS." />
+    <link rel="stylesheet" href="pico.min.css" />
+</head>
+
+<body>
+    <header class="container">
+        <hgroup>
+            <h1>Web Testing & Development</h1>
+            <p>Exploring best practices in web development and testing with modern tools.</p>
+        </hgroup>
+    </header>
+
+    <main class="container">
+        <section id="introduction">
+            <h2>Introduction to Web Testing</h2>
+            <p>Web testing ensures the functionality, usability, security, and performance of a website across various
+                devices and browsers.</p>
+            <p>Common tests include UI validation, functional testing, load testing, and security assessments.</p>
+        </section>
+
+        <section id="automation">
+            <h2>Automation in Testing</h2>
+            <p>Automated testing helps improve efficiency by running pre-scripted test cases to validate software
+                functionality.</p>
+            <p>Popular tools include Selenium, Cypress, Playwright, and Puppeteer.</p>
+        </section>
+
+        <section id="best-practices">
+            <h2>Best Practices in Development</h2>
+            <ul>
+                <li>Write clean, maintainable code following coding standards.</li>
+                <li>Use version control systems like Git for code tracking.</li>
+                <li>Implement Continuous Integration/Continuous Deployment (CI/CD) pipelines.</li>
+                <li>Ensure accessibility (a11y) and responsive design.</li>
+            </ul>
+        </section>
+
+        <section id="responsive-design">
+            <h2>Responsive & Adaptive Design</h2>
+            <p>Ensuring that web applications work seamlessly across various screen sizes using CSS frameworks like
+                PicoCSS, Bootstrap, or Tailwind.</p>
+        </section>
+
+        <section id="performance">
+            <h2>Optimizing Web Performance</h2>
+            <p>Techniques to improve speed and efficiency:</p>
+            <ul>
+                <li>Minimizing HTTP requests and using lazy loading.</li>
+                <li>Leveraging browser caching and content delivery networks (CDNs).</li>
+                <li>Optimizing images and scripts.</li>
+            </ul>
+        </section>
+
+        <section id="test-form">
+            <h2>Testing Form Elements</h2>
+            <form>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="feedback">Feedback</label>
+                <textarea id="feedback" name="feedback" placeholder="Share your thoughts"></textarea>
+
+                <fieldset>
+                    <legend>Preferred Testing Type</legend>
+                    <label><input type="radio" name="testing-type" value="manual" checked> Manual</label>
+                    <label><input type="radio" name="testing-type" value="automation"> Automation</label>
+                </fieldset>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <section id="grid-demo">
+            <h2>Responsive Grid</h2>
+            <div class="grid">
+                <div><strong>Unit Testing</strong>
+                    <p>Ensures individual components work as expected.</p>
+                </div>
+                <div><strong>Integration Testing</strong>
+                    <p>Verifies modules interact correctly.</p>
+                </div>
+                <div><strong>End-to-End Testing</strong>
+                    <p>Tests entire workflows for real-world scenarios.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="dropdown">
+            <h2>Testing Categories</h2>
+            <details>
+                <summary>Select a category</summary>
+                <ul>
+                    <li>Functional Testing</li>
+                    <li>Performance Testing</li>
+                    <li>Security Testing</li>
+                    <li>Usability Testing</li>
+                </ul>
+            </details>
+        </section>
+    </main>
+
+    <footer class="container">
+        <p>&copy; 2025 Web Testing & Development. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
